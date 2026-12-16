@@ -49,12 +49,12 @@ do not cover your particular topic, review their guides for guidance.
 ## Protocols
 
 - [Authorization](authorization/README.md)
+- [Auditing and Observability](auditing-and-observability/README.md)
 - [Change Requests](change-requests/README.md)
 - [Code Design](code-design/README.md)
 - [Dependency Upgrades](dependency-upgrades/README.md)
 - [Feature Flags](feature-flags/README.md)
 - [Migrations](migrations/README.md)
-- [Web Monitoring](web-monitoring/README.md)
 
 ## Testing
 

@@ -22,6 +22,8 @@ A guide for building great Rails apps.
 - Order model contents: constants, macros, public methods, private methods.
 - Use link_to for GET requests, and button_to for other HTTP verbs.
 - Use new-style `validates :name, presence: true` validations, and put all validations for a given column together.
+- Add `has_paper_trail` to every ActiveRecord model. [Auditing and
+  Observability](../auditing-and-observability/README.md) covers exceptions.
 - Avoid bypassing validations with methods like `save(validate: false)`, `update_attribute`, and `toggle`.
 - Avoid naming methods after database columns in the same class.
 - Don't return false from `ActiveModel` callbacks, but instead raise an exception.
